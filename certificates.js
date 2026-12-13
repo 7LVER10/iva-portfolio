@@ -2,6 +2,75 @@
 (function () {
   var IVA_CERTIFICATES = [
     {
+      id: 'buildclub-n8n-lovable-linkedin-lead-scraper',
+      image: 'assets/img/cert-n8n-lovable-linkedin-lead-scraper.jpg',
+      width: 1280,
+      height: 807,
+      title: 'n8n & Lovable: LinkedIn Lead Scraper Chatbot',
+      subtitle: {
+        ru: 'Курс для начинающих',
+        en: 'Beginner Course',
+        tr: 'Başlangıç kursu'
+      },
+      issuer: {
+        ru: 'Build Club',
+        en: 'Build Club',
+        tr: 'Build Club'
+      },
+      date: {
+        ru: '15 ноября 2026',
+        en: '15 November 2026',
+        tr: '15 Kasım 2026'
+      },
+      verificationUrl: 'https://campus.buildclub.ai/certificate/n8n-lovable-linkedin-lead-scraper-chatbot-fc2ac383-65d8-4e60-a541-b885382db80d'
+    },
+    {
+      id: 'buildclub-genai-prompting',
+      image: 'assets/img/cert-genai-prompting.jpg',
+      width: 1280,
+      height: 807,
+      title: 'Introduction to Gen AI and Prompting',
+      subtitle: {
+        ru: 'Курс для начинающих',
+        en: 'Beginner Course',
+        tr: 'Başlangıç kursu'
+      },
+      issuer: {
+        ru: 'Build Club',
+        en: 'Build Club',
+        tr: 'Build Club'
+      },
+      date: {
+        ru: '15 ноября 2026',
+        en: '15 November 2026',
+        tr: '15 Kasım 2026'
+      },
+      verificationUrl: 'https://campus.buildclub.ai/certificate/prompting-and-gen-ai-101-fundamentals-certification-220fdf3c-adcf-46e9-b72e-76f975d623c9'
+    },
+    {
+      id: 'buildclub-n8n-intro-to-workflows',
+      image: 'assets/img/cert-n8n-intro-to-workflows.jpg',
+      width: 1280,
+      height: 807,
+      title: 'n8n: Intro to Workflows',
+      subtitle: {
+        ru: 'Курс для начинающих',
+        en: 'Beginner Course',
+        tr: 'Başlangıç kursu'
+      },
+      issuer: {
+        ru: 'Build Club',
+        en: 'Build Club',
+        tr: 'Build Club'
+      },
+      date: {
+        ru: '14 ноября 2026',
+        en: '14 November 2026',
+        tr: '14 Kasım 2026'
+      },
+      verificationUrl: 'https://campus.buildclub.ai/certificate/intro-to-workflows-with-n8n-certification-a03e796d-e8d8-4337-a481-d188eeec4cc2'
+    },
+    {
       id: 'manus-for-finance',
       image: 'assets/img/cert-manus-for-finance.jpg',
       width: 1280,
